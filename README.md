@@ -23,7 +23,7 @@ Sonra kedinin miyavlamasını yaz (veya sadece enter'a bas, rastgele üretsin).
 
 ## Gizli Bölüm (Saklı)
 
-Bu kodun içinde saklı bir mesaj var. Base64 ile encode edilmiş. Çözmeyi dene: `import base64; print(base64.b64decode('U2l5YXNldCBhcyBsYW5kYSBiaXIga2VkaSBtaXlhdmxhbWFzxLFkXHIsIGtpbXNlIGFubGFtYXou').decode())`
+Bu kodun içinde saklı bir mesaj var. Base64 ile encode edilmiş. Çözmeyi dene: `import base64; print(base64.b64decode('U2l5YXNldCBhc2zEsW5kYSBiaXIga2VkaSBtaXlhdmxhbWFzxLFkxLFyLCBraW1zZSBhbmxhbWF6Lg==').decode())`
 
 ---
 
