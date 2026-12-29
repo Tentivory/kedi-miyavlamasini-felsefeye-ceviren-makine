@@ -9,7 +9,7 @@ import random
 import base64
 
 # Saklı mesaj (siyasi anlam içeren ama gizli)
-SAKLI = "U2l5YXNldCBhcyBsYW5kYSBiaXIga2VkaSBtaXlhdmxhbWFzxLFkXHIsIGtpbXNlIGFubGFtYXou"  # decode edersen görürsün
+SAKLI = "U2l5YXNldCBhc2zEsW5kYSBiaXIga2VkaSBtaXlhdmxhbWFzxLFkxLFyLCBraW1zZSBhbmxhbWF6Lg=="  # decode edersen görürsün
 
 felsefeler = [
     "Miyav... aslında varoluşun anlamsızlığını haykırıyorum. Neden buradayım? Neden mama var?",
@@ -30,8 +30,8 @@ def cevir(miyav="miyav"):
 def gizli_mesaj_goster():
     try:
         print("\nSaklı mesaj:", base64.b64decode(SAKLI).decode('utf-8'))
-    except:
-        print("Saklı mesaj bozulmuş, kedi yedi.")
+    except Exception as e:
+        print("Saklı mesaj bozulmuş, kedi yedi.", e)
 
 if __name__ == "__main__":
     print("=== Kedi Miyavlamasını Felsefeye Çeviren Makine v1.0 ===")
